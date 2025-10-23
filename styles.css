@@ -1,0 +1,30 @@
+header {
+  background-color: rgb(79, 79, 241);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: space-between;
+  size: 20%;
+}
+
+h1 {
+  color: rgb(66, 66, 231);
+}
+
+nav {
+  background-color: rgb(102, 102, 236);
+  display: flex;
+  flex-direction: column;
+  width: 20%;
+}
+
+a {
+  border: 2px solid white;
+  color: rgb(247, 243, 243);
+}
+
+#Products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
